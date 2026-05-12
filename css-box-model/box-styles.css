@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  background-color: #dde0e3;
+  padding: 50px;
+  border-bottom: 1px solid #5d6063;
+  border-right: 1px solid #5d6063;
+}
+
+p {
+  background-color: #dde0e3;
+  padding: 20px 0 20px 10px;
+  margin-bottom: 10px;
+
+  margin-top: 25px;
+  margin-bottom: 50px;
+}
+
+/*padding: 20px 10px;  Vertical  Horizontal 
+if values are four, it starts from top and moves in clockwise direaction
+so top, right, bottom, left
+*/
+
+/*
+border: size style color
+*/
+
+em,
+strong {
+  background-color: #b2d6ff;
+  display: inline;
+}
+
+strong {
+  margin: 50px;
+}
+
+.divs {
+  color: #fff;
+  background-color: #5995da;
+  font-weight: bold;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #5d6063;
+  border-radius: 5px;
+
+  width: 200px;
+  box-sizing: border-box; /* Add this */
+
+  /*centering out button element*/
+  margin: 200px auto;
+}
+
+body {
+  text-align: center;
+}
+
+a:link {
+  color: blue;
+  text-decoration: none;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: aqua;
+  text-decoration: underline;
+}
+
+a:active {
+  color: red;
+}
+
+a:visited:hover {
+  color: orange;
+}
